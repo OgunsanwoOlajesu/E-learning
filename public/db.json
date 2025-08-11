@@ -1,0 +1,21 @@
+{
+  "navLinks": [
+    { "title": "Home", "to": "/" },
+    {
+      "title": "Pages",
+      "dropdown": true,
+
+      "items": [
+        { "label": "Action", "href": "#" },
+        { "label": "Another action", "href": "#" },
+        { "label": "Something else here", "href": "#" }
+      ]
+    },
+    { "title": "Courses", "to": "/courseS" },
+    { "title": "About Us", "to": "/about" },
+    { "title": "Pricing", "to": "/pricing" },
+    { "title": "Contact", "to": "/contact" }
+  ],
+
+  "users": []
+}

@@ -1,0 +1,15 @@
+.announcement-container {
+  background-color: $elearning-primary;
+  border-radius: $elearning-radius-sm;
+
+  .announcement-text {
+    color: $elearning-white;
+    text-align: center;
+    font-size: $elearning-font-xxs;
+    padding: $elearning-space-sm-1 $elearning-space-sm-2;
+
+    @media (min-width: 400px) {
+      font-size: $elearning-font-sm;
+    }
+  }
+}

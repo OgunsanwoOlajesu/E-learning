@@ -1,0 +1,109 @@
+.nav-link {
+  color: $elearning-text-muted !important;
+  text-decoration: none !important;
+  font-weight: $elearning-font-weight-bold !important;
+  padding: $elearning-space-md $elearning-space-lg !important;
+  transition: $elearning-transition-fast !important;
+
+  &:hover {
+    color: $elearning-primary-dark !important;
+  }
+
+  &.active {
+    color: $elearning-primary !important;
+  }
+
+  @media (max-width: 767.98px) {
+    &:hover {
+      color: $elearning-white !important;
+      background: $elearning-primary-dark;
+    }
+  }
+}
+
+.navbar {
+  position: relative;
+  z-index: 1001;
+
+  .logo-img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .navbar-toggler {
+    border: none;
+
+    .navbar-toggler-icon {
+      display: inline-block;
+      width: $elearning-font-xxxl;
+      height: $elearning-font-xxxl;
+      background-image: url("@/assets/img/icons/menu-icon.png");
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: 100%;
+      cursor: pointer;
+    }
+  }
+
+  .close-icon {
+    font-size: 2rem;
+    line-height: 1;
+    color: #000;
+  }
+}
+
+.navbar-toggler:focus {
+  text-decoration: none;
+  outline: 0;
+  box-shadow: none !important;
+}
+
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    width: 70%;
+    transform: translate(-50%, 0);
+    background: white;
+    z-index: 1000;
+    overflow: hidden;
+    max-height: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: max-height 0.5s ease, opacity 0.4s ease, visibility 0.4s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+
+    &.show {
+      max-height: 600px;
+      opacity: 1;
+      visibility: visible;
+    }
+  }
+
+  @media (max-width: 767.98px) {
+    .navbar-collapse {
+      width: 100%;
+      left: 0;
+      transform: none;
+    }
+  }
+
+  .navbar-collapse ul li {
+    opacity: 0;
+    transform: translateY(-30px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+  }
+
+  .navbar-collapse.show ul li {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dropdown-item.active,
+.dropdown-item:active {
+  color: $elearning-white !important;
+  text-decoration: none;
+  background-color: $elearning-primary-dark !important;
+}

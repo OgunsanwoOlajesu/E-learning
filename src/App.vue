@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <script setup>
 import { RouterLink, RouterView } from 'vue-router'
 import HelloWorld from './components/HelloWorld.vue'
@@ -83,3 +84,19 @@ nav a:first-of-type {
   }
 }
 </style>
+=======
+<template>
+  <div class="container-fluid p-0">
+    <Header />
+    <router-view></router-view>
+    <FooterVue />
+  </div>
+</template>
+
+<script setup>
+import FooterVue from "./components/layout-folder/Footer.vue";
+import Header from "./components/layout-folder/Header.vue";
+</script>
+
+<style lang="scss" scoped></style>
+>>>>>>> f8f6d2b (first commit)

@@ -1,0 +1,58 @@
+.footer-logo {
+  width: 44px;
+  height: 44px;
+  margin-bottom: $elearning-space-lg-2;
+}
+
+.brand-details {
+  .brand-list {
+    display: flex;
+    margin-bottom: $elearning-space-sm-1;
+    color: $elearning-text-muted !important;
+
+    a {
+      color: $elearning-text-muted !important;
+
+      &:hover {
+        color: $elearning-primary-dark !important;
+      }
+    }
+
+    span i {
+      width: 22px;
+      margin-right: $elearning-space-sm-2;
+
+      &:hover ~ span {
+        color: $elearning-primary-dark !important;
+      }
+    }
+
+    &:hover {
+      color: $elearning-primary-dark !important;
+    }
+  }
+}
+
+.social-container {
+  display: flex;
+  gap: $elearning-space-md-2;
+
+  .social-icon {
+    padding: $elearning-space-sm-2;
+    background-color: $elearning-light-bg;
+    border-radius: $elearning-radius-sm;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: $elearning-transition-slow;
+
+    &:hover {
+      background-color: $elearning-primary;
+      color: $elearning-secondary;
+    }
+
+    i {
+      font-size: $elearning-font-lg;
+    }
+  }
+}

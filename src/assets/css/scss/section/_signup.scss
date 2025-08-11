@@ -1,0 +1,130 @@
+.signup-card {
+  padding: $elearning-font-xxxl;
+  border-radius: $elearning-radius-md;
+  background: $elearning-white;
+  margin: $elearning-space-xxxxl 0;
+
+  .signup-card-content {
+    .signup-card-title {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: $elearning-font-xxl;
+      color: $elearning-text-color;
+    }
+
+    .signup-card-text {
+      text-align: center;
+      color: $elearning-text-muted;
+    }
+  }
+
+  .signup-card-form {
+    .form-control {
+      display: block;
+      width: 100%;
+      ///////
+      padding: $elearning-space-sm-2 $elearning-space-md-2;
+      font-size: $elearning-font-sm;
+      ////
+      font-weight: 400;
+      line-height: 1.5;
+      color: var(--bs-body-color);
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+      background-color: var(--bs-body-bg);
+      background-clip: padding-box;
+      ////////
+      border: var(--bs-border-width) solid $elearning-border-color !important;
+      //////
+      border-radius: var(--bs-border-radius);
+      transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+
+      @media (min-width: 400px) {
+        padding: $elearning-space-md-2;
+      }
+
+      &::placeholder {
+        color: $elearning-text-muted !important;
+      }
+
+      &:focus {
+        color: $elearning-text-color !important;
+        background-color: $elearning-white !important;
+        border-color: $elearning-primary !important;
+        outline: 0;
+        box-shadow: 0 0 0 0.25rem rgba($elearning-primary, 0.25) !important;
+      }
+    }
+
+    .toggle-password {
+      position: absolute;
+      top: 50%;
+      right: $elearning-space-lg;
+      transform: translateY(-50%);
+      cursor: pointer;
+      color: $elearning-text-muted;
+      font-size: $elearning-font-lg;
+
+      &:hover {
+        color: $elearning-primary;
+      }
+    }
+
+    .forget {
+      text-decoration: none !important;
+      color: $elearning-text-muted !important;
+      text-align: end !important;
+      padding: 0 !important;
+
+      &:hover {
+        color: $elearning-primary !important;
+      }
+    }
+
+    .form-check {
+      display: flex !important;
+      align-items: center;
+      gap: $elearning-space-sm;
+
+      .form-check-label {
+        color: $elearning-text-muted !important;
+      }
+
+      .form-check-input {
+        border: 1px solid $elearning-border-gray !important;
+        background-color: $elearning-white !important;
+        width: 1.5em !important;
+        height: 1.5em !important;
+
+        &:checked {
+          background-color: $elearning-primary !important;
+          border-color: $elearning-primary !important;
+        }
+
+        &:focus {
+          box-shadow: 0 0 0 0.25rem rgba($elearning-primary, 0.25) !important;
+        }
+      }
+    }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      text-align: center;
+      color: #999;
+      margin: 1rem 0;
+      padding: 0;
+    }
+
+    .divider::before,
+    .divider::after {
+      content: "";
+      flex: 1;
+      border-bottom: 1px solid #ccc !important;
+      margin: 0 0.75em;
+    }
+  }
+}

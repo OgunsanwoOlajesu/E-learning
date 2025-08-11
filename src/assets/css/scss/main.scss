@@ -1,0 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap");
+
+@import "base/variables";
+@import "base/globals";
+@import "base/reset";
+@import "base/typography";
+
+// sections
+@import "./section/announcement";
+@import "./section/header";
+@import "./section/navbar";
+@import "./section/footer";
+@import "./section/login";
+@import "./section/signup";

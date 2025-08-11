@@ -1,0 +1,7 @@
+.header-container {
+  padding-top: $elearning-space-lg-2;
+
+  @media (min-width: 375px) {
+    padding-top: $elearning-space-xxl;
+  }
+}
